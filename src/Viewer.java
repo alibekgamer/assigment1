@@ -7,7 +7,7 @@ public class Viewer {
         this.balance = balance;
     }
 
-    // Getters
+    
     public String getName() {
         return name;
     }
